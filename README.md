@@ -14,4 +14,4 @@ Evaluation toolbox: [SOD_Evaluation_Metrics](https://github.com/zyjwuyan/SOD_Eva
 
 ## Saliency Maps
 
-显著性特征图的链接：XXX
+The link：[https://1drv.ms/u/c/0841c6c3c0ef9a79/IQCcMcfMepDTR6sMThGJcJnRAdxa0_BzM7e0aymcgaRRlSo?e=pjs38S]
